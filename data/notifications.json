@@ -1,8 +1,29 @@
 {
-  "generated_at": "2026-12-14T02:28:38+00:00",
+  "generated_at": "2026-12-15T08:39:01+00:00",
   "status": "ok",
-  "total": 5,
+  "total": 6,
   "events": [
+    {
+      "key": "e6535dc9fea2ebac4d44",
+      "id": "e6535dc9fea2ebac4d44",
+      "kind": "Possível alteração na página oficial",
+      "title": "PRONINC 2026 — Economia Solidária",
+      "org": "Finep",
+      "url": "https://www.finep.gov.br/en/e/chamada-publica/222684/1057230",
+      "detected_at": "2026-12-15T08:39:01+00:00",
+      "watched": true,
+      "requires_review": true,
+      "relevance": {
+        "score": 60,
+        "level": "Média",
+        "themes": [
+          "Água e meio ambiente",
+          "Startups e inovação",
+          "Pesquisa institucional"
+        ],
+        "route": "Proponente e requisitos a confirmar no edital oficial"
+      }
+    },
     {
       "key": "ea45e0279e13a422bca5",
       "id": "ea45e0279e13a422bca5",
